@@ -60,6 +60,8 @@ doFilter（）是过滤器的核心
 说明这个url已经经过了我们的Filter
 其他不要设置，我们执行看下结果：
 
+![](images/springboot-0.png)
+
 ![](images/springboot-1.png)
 
 可以看到，只需要一个类我们就实现了一个简单的过滤器
