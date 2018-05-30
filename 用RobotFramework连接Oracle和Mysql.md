@@ -59,7 +59,7 @@ pip install robotframework-databaselibrary
 
 3. 安装完成后，在Python27\Lib\site-packages下，分别存在以下标注的三个文件或者文件夹：
 
-![](images/db-7.JPG)
+![](images/db-7.jpg)
 
 ## 导入DatabaseLibrary包到Robotframework
 
